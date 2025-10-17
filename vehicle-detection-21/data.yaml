@@ -1,0 +1,13 @@
+names:
+- mobil
+- motor
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: vehicle-detection-i66s2
+  url: https://universe.roboflow.com/final-project-7gql2/vehicle-detection-i66s2/dataset/21
+  version: 21
+  workspace: final-project-7gql2
+test: ../test/images
+train: ../train/images
+val: ../valid/images
